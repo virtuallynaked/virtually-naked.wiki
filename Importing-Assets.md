@@ -14,9 +14,12 @@ Daz Assets can be purchased from the [Daz Store](https://www.daz3d.com/shop) and
 * [Rune 7](https://www.daz3d.com/rune-7)
 * [Victoria 7](https://www.daz3d.com/victoria-7)
 * [Liv Hair for Genesis 3 Females and Genesis 8 Females](https://www.daz3d.com/liv-hair-for-genesis-3-female-s-and-genesis-8-female-s)
+
 Both "Genesis 3 Female Starter Essentials" and "Genesis 3 Female Genitalia" as well as at least one character are required.
 
 Unzip each asset to its own directory under `source-assets/daz-assets` (e.g., `source-assets\daz-assets\Genesis3FemaleBodyMorphs`). Then use the [Daz Studio Batch Convert tool](http://docs.daz3d.com/doku.php/public/software/dazstudio/4/referenceguide/interface/action/index/dzbatchconvertpaneaction/start) (Windows > Panes (Tabs) > Batch Convert) to uncompress the DUF files.
+
+![batch-convert-dialog](assets/batch-convert-dialog.png)
 
 ### Environments
 
@@ -26,3 +29,4 @@ One HDR image appropriate for use as an environment is included with Daz Studio:
 
 ### Animations
 
+Download the base set of animations [here](assets/mixamo-animations.7z) and unzip into the `source-assets/mixamo-animations` directory.

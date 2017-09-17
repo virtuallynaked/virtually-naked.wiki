@@ -1,6 +1,6 @@
 The Importer project converts game assets from their native format to the internal formats used by the Viewer.
 
-Note that you can skip 
+_Note: Instead of importing assets, you can also also run the Viewer against pre-imported assets from a build of Virtually Naked that you've downloaded. In which case you can skip this section and proceed to [Running the Viewer](Running-the-Viewer)._
 
 ## Acquiring assets
 

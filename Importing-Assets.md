@@ -1,5 +1,7 @@
 The Importer project converts game assets from their native format to the internal formats used by the Viewer.
 
+Note that you can skip 
+
 ## Acquiring assets
 
 The Importer reads its source assets from the `source-assets` directory.
@@ -37,8 +39,12 @@ One HDR image appropriate for use as an environment is included with Daz Studio:
 
 Download the base set of animations [here](assets/mixamo-animations.7z) and unzip into the `source-assets/mixamo-animations` directory.
 
-## Running the Importer
-
-Once your source assets are ready, you can run the Importer from Visual Studio.
+## Configuring the Importer
 
 The importer gets the list of assets to import from the constants defined in the `Viewer/src/FigureActiveSettings.cs` (which also defines the startup configuration for the Viewer). By default, the 'Ruins B' environment, 'Eva' character, 'Liv' hair, and 'idle' animation are imported. If you don't have one of these assets, change `FigureActiveSettings` to refer to an asset you do have before running the importer; animation and hair can both be set to `null` but environment and character are required.
+
+## Running the Importer
+
+Once your source assets are ready, you can run the Importer project from Visual Studio. It takes the importer roughly 10 minutes to fully import a character, longer if texture compression is turned on.
+
+On subsequent runs, the Importer will skip processing of assets that have already been imported. To force the Importer to re-import an asset, delete the associated files from the `work` directory before running the importer.

@@ -1,1 +1,4 @@
-Welcome to the virtually-naked wiki!
+### Instructions
+* [[Building]]
+* [[Importing Assets]] (optional)
+* [[Running the Viewer]]

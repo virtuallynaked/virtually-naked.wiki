@@ -23,7 +23,7 @@ Daz Assets can be purchased from the [Daz Store](https://www.daz3d.com/shop) and
 
 Both "Genesis 3 Female Starter Essentials" and "Genesis 3 Female Genitalia" as well as at least one character are required.
 
-Unzip each asset to its own directory under `source-assets/daz-assets` (e.g., `source-assets\daz-assets\Genesis3FemaleBodyMorphs`). Then use the [Daz Studio Batch Convert tool](http://docs.daz3d.com/doku.php/public/software/dazstudio/4/referenceguide/interface/action/index/dzbatchconvertpaneaction/start) (Windows > Panes (Tabs) > Batch Convert) to uncompress the DUF files.
+Unzip each asset to its own directory under `source-assets/daz-assets` (e.g., `source-assets\daz-assets\Genesis3FemaleBodyMorphs`; the exact directory name doesn't matter). Then use the [Daz Studio Batch Convert tool](http://docs.daz3d.com/doku.php/public/software/dazstudio/4/referenceguide/interface/action/index/dzbatchconvertpaneaction/start) (Windows > Panes (Tabs) > Batch Convert) to uncompress the DUF files.
 
 ![batch-convert-dialog](assets/batch-convert-dialog.png)
 

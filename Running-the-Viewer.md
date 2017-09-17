@@ -1,4 +1,4 @@
-The Viewer project is the app that displays content on the Viewer project. The Viewer can be configured either load content from the `work` directory that the Importer imports to, or from pre-imported archive included with a build of Virtually Naked you've downloaded.
+The Viewer project is the app that displays content on the Viewer project. The Viewer can be configured to load content either from the `work` directory that the Importer imports to, or from a pre-imported archive included with a build of Virtually Naked you've downloaded.
 
 ### Configuring the Viewer to use pre-imported assets from a downloaded build
 1. Open the project properties for the Viewer project in Visual Studio.

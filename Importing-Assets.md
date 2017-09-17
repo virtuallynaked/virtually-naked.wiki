@@ -1,3 +1,5 @@
+The Importer project converts game assets from their native format to the internal formats used by the Viewer.
+
 ## Acquiring assets
 
 The Importer reads its source assets from the `source-assets` directory.

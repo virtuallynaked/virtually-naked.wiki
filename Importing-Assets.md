@@ -4,11 +4,11 @@ The Importer project converts game assets from their native format to the intern
 
 The Importer reads its source assets from the `source-assets` directory.
 
-Aside from a handful of light-weight assets, most of the source assets are not included in the code repository (either for file-size or licensing reasons). So before running the Importer, you'll first need to acquire some assets and put them in the appropriate place under the `source-assets` directory.
+Aside from a handful of light-weight assets, most of the source assets are not included with code (either for file-size or licensing reasons). So before running the Importer, you'll first need to acquire some assets and put them in the appropriate place under the `source-assets` directory.
 
 ### Daz assets
 
-Daz Assets can be purchased from the [Daz Store](https://www.daz3d.com/shop) and then downloaded from their [Product Library](https://www.daz3d.com/downloader/customer/files). At the time of writing, the latest release of Virtually Naked uses the following assets:
+Daz Assets can be purchased from the [Daz Store](https://www.daz3d.com/shop) and then downloaded from their [Product Library](https://www.daz3d.com/downloader/customer/files). Both "Genesis 3 Female Starter Essentials" and "Genesis 3 Female Genitalia" as well as at least one character are required. At the time of writing, the latest release of Virtually Naked uses the following:
 * [Genesis 3 Female Starter Essentials](https://www.daz3d.com/genesis-3-starter-essentials)
 * Genesis 3 Female Genitalia (included with Pro bundles; e.g. [Victoria 7 Pro Bundle](https://www.daz3d.com/victoria-7-pro-bundle))
 * [Genesis 3 Female Body Morphs](https://www.daz3d.com/genesis-3-female-body-morphs)
@@ -21,7 +21,7 @@ Daz Assets can be purchased from the [Daz Store](https://www.daz3d.com/shop) and
 * [Victoria 7](https://www.daz3d.com/victoria-7)
 * [Liv Hair for Genesis 3 Females and Genesis 8 Females](https://www.daz3d.com/liv-hair-for-genesis-3-female-s-and-genesis-8-female-s)
 
-Both "Genesis 3 Female Starter Essentials" and "Genesis 3 Female Genitalia" as well as at least one character are required.
+
 
 Unzip each asset to its own directory under `source-assets/daz-assets` (e.g., `source-assets\daz-assets\Genesis3FemaleBodyMorphs`; the exact directory name doesn't matter). Then use the [Daz Studio Batch Convert tool](http://docs.daz3d.com/doku.php/public/software/dazstudio/4/referenceguide/interface/action/index/dzbatchconvertpaneaction/start) (Windows > Panes (Tabs) > Batch Convert) to uncompress the DUF files.
 
@@ -29,7 +29,7 @@ Unzip each asset to its own directory under `source-assets/daz-assets` (e.g., `s
 
 ### Environments
 
-The `source-assets/environments` contains panoramic HDR images for import. At least one environment is required.
+The `source-assets/environments` directory contains panoramic HDR images for import. At least one environment is required.
 
 One HDR image appropriate for use as an environment is included with Daz Studio: `%Program Files%\DAZ 3D\DAZStudio4\shaders\iray\resources\DTHDR-RuinsB-500.hdr`.
 

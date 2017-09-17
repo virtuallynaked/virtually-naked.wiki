@@ -1,4 +1,4 @@
-The Viewer project is the app that renders content from your VR Headset. The Viewer can be configured to load content either from the `work` directory that the Importer imports to, or from a pre-imported archive included with a build of Virtually Naked you've downloaded.
+The Viewer project is the app that displays content on your VR Headset. The Viewer can be configured to load assets either from the `work` directory that the Importer imports to, or from a pre-imported archive included with a build of Virtually Naked you've downloaded.
 
 ### Configuring the Viewer to use pre-imported assets from a downloaded build
 1. Open the project properties for the Viewer project in Visual Studio.

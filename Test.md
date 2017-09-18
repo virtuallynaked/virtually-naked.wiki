@@ -1,1 +1,1 @@
-<div class="tip">Foo</div>
+<aside class="notice">Foo</aside>

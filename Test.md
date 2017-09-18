@@ -1,1 +1,0 @@
-<aside class="notice">Foo</aside>

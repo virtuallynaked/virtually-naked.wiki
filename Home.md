@@ -11,4 +11,4 @@ Builds of Virtually Naked can be downloaded from the [Virtually Naked Patreon pa
 
 ## Other Documentation
 
-* [[Technology Overview]]
+* [[Rendering Overview]]

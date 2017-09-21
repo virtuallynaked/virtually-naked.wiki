@@ -48,3 +48,48 @@ The importer gets the list of assets to import from the constants defined in the
 Once your source assets are ready, you can run the Importer project from Visual Studio. It takes the importer roughly 10 minutes to fully import a character, longer if texture compression is turned on.
 
 On subsequent runs, the Importer will skip processing of assets that have already been imported. To force the Importer to re-import an asset, delete the associated files from the `work` directory before running the importer.
+
+## Expected output
+
+If the importer runs successfully, it should create the following files under the work directory:
+
+```
+recipes/
+    figures/
+        genesis-3-female.dat
+        genesis-3-female-genitalia.dat
+        <active-hair>.dat
+environments/
+    <active-environment>/
+        diffuse.dds
+        glossy.dds
+figures/
+    genesis-3-female/
+        animations/
+            *.dat
+        material-sets/
+            <active-character>/
+                material-settings.dat
+                *.dds
+        occlusion/
+            occlusion-infos.array
+        refinement/
+            (...)
+        scattering/
+            <active-character>/
+                scattering-form-factor-elements.array
+                scattering-form-factor-segments.array
+        shapes/
+            <active-character>/
+                channel-inputs.dat
+                occluder-parameters.dat
+        uv-sets/
+            (...)
+        bone-system-recipe.dat
+        channel-system-recipe.dat
+        inverter-parameters.dat
+        shaper-parameters.dat
+        surface-properties.dat
+    <active-hair>/
+        (similar structure to genesis-3-female)
+```

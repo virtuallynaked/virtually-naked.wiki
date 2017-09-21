@@ -66,11 +66,11 @@ environments/
 figures/
     genesis-3-female/
         animations/
-            *.dat
+            (various *.dat files)
         material-sets/
             <active-character>/
                 material-settings.dat
-                *.dds
+                (various *.dds files)
         occlusion/
             occlusion-infos.array
         refinement/

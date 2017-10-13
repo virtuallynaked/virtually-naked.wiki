@@ -41,7 +41,7 @@ Download the base set of animations [here](assets/mixamo-animations.7z) and unzi
 
 ## Configuring the Importer
 
-The importer gets the list of assets to import from the constants defined in the `Viewer/src/FigureActiveSettings.cs` (which also defines the startup configuration for the Viewer). By default, the 'Ruins B' environment, 'Eva' character, 'Liv' hair, and 'idle' animation are imported. If you don't have one of these assets, change `FigureActiveSettings` to refer to an asset you do have before running the importer; animation and hair can both be set to `null` but environment and character are required.
+The importer gets the list of assets to import from the constants defined in the `Viewer/src/InitialSettings.cs` (which also defines the startup configuration for the Viewer). By default, the 'Ruins B' environment, 'Eva' character, 'Liv' hair, and 'idle' animation are imported. If you don't have one of these assets, change `FigureActiveSettings` to refer to an asset you do have before running the importer; animation and hair can both be set to `null` but environment and character are required.
 
 ## Running the Importer
 

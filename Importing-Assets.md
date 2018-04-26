@@ -80,8 +80,6 @@ content/core/
         surface-properties.dat
 
 content/<active-character>/
-    textures/
-        (various *.dds files)
     figures/genesis-3-female/
         material-sets/
             <active-character>/
@@ -94,8 +92,12 @@ content/<active-character>/
             <active-character>/
                 channel-inputs.dat
                 occluder-parameters.dat
+    textures/
+        (various *.dds files)
 
 content/<active-hair-or-outfit>/
-    /figures/<active-hair-or-clothing>/
+    figures/<active-hair-or-clothing>/
         (similar structure to figures/genesis-3-female)
+    textures/
+        (various *.dds files)
 ```

@@ -81,17 +81,14 @@ content/core/
 
 content/<active-character>/
     figures/genesis-3-female/
-        material-sets/
-            <active-character>/
-                material-settings.dat
-        scattering/
-            <active-character>/
-                scattering-form-factor-elements.array
-                scattering-form-factor-segments.array
-        shapes/
-            <active-character>/
-                channel-inputs.dat
-                occluder-parameters.dat
+        material-sets/<active-character>/
+            material-settings.dat
+        scattering/<active-character>/
+            scattering-form-factor-elements.array
+            scattering-form-factor-segments.array
+        shapes/<active-character>/
+            channel-inputs.dat
+            occluder-parameters.dat
     textures/
         (various *.dds files)
 

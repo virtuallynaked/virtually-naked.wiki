@@ -3,7 +3,7 @@ The Viewer project is the app that renders assets and displays them in your VR H
 ### Configuring the Viewer to use pre-imported assets from a downloaded build
 1. Open the project properties for the Viewer project in Visual Studio.
 2. Switch to the Debug tab.
-3. Set the `--content` command line argument to point to the `content` directory file from a build you've downloaded ([see screenshot](assets/viewer-project-settings-pre-imported.png)).
+3. Set the `--content` command line argument to point to the `content` directory from a build you've downloaded ([see screenshot](assets/viewer-project-settings-pre-imported.png)).
 
 ### Configuring the Viewer to use assets from the Importer
 1. [[Import assets.|Importing Assets]]

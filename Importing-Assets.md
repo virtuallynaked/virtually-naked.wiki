@@ -40,7 +40,7 @@ Download the base set of animations [here](assets/mixamo-animations.7z) and unzi
 
 ## Configuring the Importer
 
-The importer gets the list of assets to import from the constants defined in the `Viewer/src/InitialSettings.cs` (which also defines the startup configuration for the Viewer). By default, the 'Ruins B' environment, 'Eva' character, 'Liv' hair, and 'idle' animation are imported. If you don't have one of these assets, change `FigureActiveSettings` to refer to an asset you do have before running the importer; animation and hair can both be set to `null` but environment and character are required.
+The importer gets the list of assets to import from the constants defined in the `Viewer/src/InitialSettings.cs` (which also defines the startup configuration for the Viewer). By default, the 'Ruins B' environment, 'Eva' character, 'Liv' hair, and 'idle' animation are imported. If you don't have one of these assets, change `InitialSettings` to refer to an asset you do have before running the importer; animation and hair can both be set to `null` but environment and character are required.
 
 ## Running the Importer
 
@@ -58,22 +58,34 @@ recipes/
         genesis-3-female.dat
         genesis-3-female-genitalia.dat
         <active-hair>.dat
-environments/
-    <active-environment>/
-        diffuse.dds
-        glossy.dds
-figures/
-    genesis-3-female/
+
+content/core/
+    environments/
+        <active-environment>/
+            diffuse.dds
+            glossy.dds
+    figures/genesis-3-female/
         animations/
             (various *.dat files)
-        material-sets/
-            <active-character>/
-                material-settings.dat
-                (various *.dds files)
         occlusion/
             occlusion-infos.array
         refinement/
             (...)
+        uv-sets/
+            (...)
+        bone-system-recipe.dat
+        channel-system-recipe.dat
+        inverter-parameters.dat
+        shaper-parameters.dat
+        surface-properties.dat
+
+content/<active-character>/
+    textures/
+        (various *.dds files)
+    figures/genesis-3-female/
+        material-sets/
+            <active-character>/
+                material-settings.dat
         scattering/
             <active-character>/
                 scattering-form-factor-elements.array
@@ -82,13 +94,8 @@ figures/
             <active-character>/
                 channel-inputs.dat
                 occluder-parameters.dat
-        uv-sets/
-            (...)
-        bone-system-recipe.dat
-        channel-system-recipe.dat
-        inverter-parameters.dat
-        shaper-parameters.dat
-        surface-properties.dat
-    <active-hair>/
-        (similar structure to genesis-3-female)
+
+content/<active-hair-or-outfit>/
+    /figures/<active-hair-or-clothing>/
+        (similar structure to figures/genesis-3-female)
 ```

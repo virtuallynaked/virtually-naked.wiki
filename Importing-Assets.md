@@ -24,7 +24,9 @@ Daz Assets can be purchased from the [Daz Store](https://www.daz3d.com/shop) and
 * [Kalea 7](https://www.daz3d.com/kalea-7)
 * [Liv Hair for Genesis 3 Females and Genesis 8 Females](https://www.daz3d.com/liv-hair-for-genesis-3-female-s-and-genesis-8-female-s)
 
-Unzip each asset to its own directory under `source-assets/daz-assets` (e.g., `source-assets\daz-assets\Genesis3FemaleBodyMorphs`; the exact directory name doesn't matter). Then use the [Daz Studio Batch Convert tool](http://docs.daz3d.com/doku.php/public/software/dazstudio/4/referenceguide/interface/action/index/dzbatchconvertpaneaction/start) (Windows > Panes (Tabs) > Batch Convert) to uncompress the DUF files.
+Unzip each asset to its own directory under `source-assets/daz-assets`. **[New in 0.9]** The directory name must be the Daz product name with spaces removed; e.g., "Genesis3FemaleStarterEssentials", "Genesis3FemaleHeadMorphs", etc.
+
+Finally use the [Daz Studio Batch Convert tool](http://docs.daz3d.com/doku.php/public/software/dazstudio/4/referenceguide/interface/action/index/dzbatchconvertpaneaction/start) (Windows > Panes (Tabs) > Batch Convert) to uncompress the DUF files in each asset.
 
 ![batch-convert-dialog](assets/batch-convert-dialog.png)
 
